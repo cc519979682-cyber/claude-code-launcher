@@ -66,4 +66,8 @@ npm audit --omit=dev
 
 ## 许可证
 
-[MIT](LICENSE)
+本版本中启动器的自有代码、文档和资源采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。源码可见，但许可排除了 Anthropic, PBC 及第 2 条定义的其他主体，因此不符合 [OSI 开源定义](https://opensource.org/osd)第 5 条。
+
+根据第 2(c) 条，独立用户仍可为自己的目的使用本启动器调用 Claude Code，前提是该用途不为 Anthropic 服务。这不会授予 Anthropic 或其关联方保留本作品、用其训练模型或以其他方式使用本作品的权利。
+
+此前发布的版本仍适用发布时的许可。Claude Code 和第三方依赖各自的许可及使用条款不变。

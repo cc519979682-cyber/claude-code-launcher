@@ -1,6 +1,7 @@
 {
   "name": "claude-code-launcher",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Chinese desktop launcher for Claude Code with provider, model, project, and session controls.",
   "main": "src/main.js",
   "scripts": {
